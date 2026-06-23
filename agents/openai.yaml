@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wireless Academic Humanizer"
+  short_description: "Humanize wireless communication papers"
+  default_prompt: "Use $humanizer-wireless-academic to humanize this wireless communications manuscript while preserving equations, metrics, and claims."
