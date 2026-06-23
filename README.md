@@ -11,10 +11,14 @@ A codex skill for editing academic manuscripts in wireless communications, telec
 
 ## Structure
 
-- `SKILL.md` â€” skill description and editing workflow
-- `agents/` â€” agent configuration files
-- `references/` â€” pattern guidance and example rewrites used by the skill
+- SKILL.md — skill description and editing workflow
+- gents/ — agent configuration files
+- eferences/ — pattern guidance and example rewrites used by the skill
+
+## Attribution
+
+This skill is based on the methodology and design of the [blader/humanizer](https://github.com/blader/humanizer) repository.
 
 ## License
 
-This project is released under the MIT License.
+This project is released under the MIT License. See LICENSE for details.
