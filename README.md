@@ -11,9 +11,9 @@ A codex skill for editing academic manuscripts in wireless communications, telec
 
 ## Structure
 
-- SKILL.md — skill description and editing workflow
-- gents/ — agent configuration files
-- eferences/ — pattern guidance and example rewrites used by the skill
+- SKILL.md â€” skill description and editing workflow
+- agents/ â€” agent configuration files
+- references/ â€” pattern guidance and example rewrites used by the skill
 
 ## Attribution
 
